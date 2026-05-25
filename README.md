@@ -123,7 +123,7 @@ Synthesis of four real discernments conducted with the skill on realistic scenar
 ### What these four cases cover together
 
 | Pattern | Case | Action |
-| --- | --- | --- |
+|---|---|---|
 | Structural Babel | HR CV pre-screening | Redesign |
 | Honest construction site half-way | Legal review | Pay the debts before go-live |
 | Good design, data debt | Radiology | Bias testing and public documentation |
@@ -148,11 +148,11 @@ The skill follows the Pope's own guidance in §14: *«chiarezza che illumina e f
 
 ## References
 
-- **Full encyclical text** (canonical IT): [https://www.vatican.va/content/leo-xiv/it/encyclicals/documents/20260515-magnifica-humanitas.html](https://www.vatican.va/content/leo-xiv/it/encyclicals/documents/20260515-magnifica-humanitas.html)
-- **English version**: [https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html](https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html)
+- **Full encyclical text** (canonical IT): [vatican.va/content/leo-xiv/it/encyclicals/documents/20260515-magnifica-humanitas.html](https://www.vatican.va/content/leo-xiv/it/encyclicals/documents/20260515-magnifica-humanitas.html)
+- **English version**: [vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html](https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html)
 - **Chapter 3** (specific to AI, §§90-130) is the primary source for this skill.
-- *Compendium of the Social Doctrine of the Church*: [https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_it.html](https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_it.html)
-- *Dignitas Infinita* (CDF, 2024): [https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_it.html](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_it.html)
+- *Compendium of the Social Doctrine of the Church*: [vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_it.html](https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_it.html)
+- *Dignitas Infinita* (CDF, 2024): [vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_it.html](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_it.html)
 - *Laudato Si'* (2015) and *Fratelli Tutti* (2020) — antecedent encyclicals on technology and fraternity.
 
 ---
@@ -182,3 +182,7 @@ Pull requests welcome, especially for:
 Built as a practical exercise in responsible use of AI after the publication of *Magnifica Humanitas* (15 May 2026).
 
 Maintained by **[Agent Engineering Studio](https://agentengineering.it)**.
+
+---
+
+> *«To be builders of communion, not architects of Babel.»* — *Magnifica Humanitas* §16
